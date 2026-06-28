@@ -1,0 +1,28 @@
+print("PERSONAL CARD")
+
+name = input('Enter your name: ')
+age = int(input('Enter your age: '))
+friend=(input('Enter your best friend name:'))
+rollno = int(input('Enter your roll number: '))
+school = input('Enter your school name: ')
+subject = input('Enter your favourite subject: ')
+teacher = input('Enter your favourite teacher name: ')
+hobby = input('Enter your hobby: ')
+game = input('Enter your favourite game: ')
+phone = input('Enter your phone number: ')
+
+print("PERSONAL CARD")
+
+print("WELCOME", name)
+print("Your Age is", age)
+print("Your best freind is",friend)
+print("Your Roll No is", rollno)
+print("Your School name is", school)
+print("Your favourite Subject is", subject)
+print("Your  favourite Teacher is", teacher)
+print("Your Hobby is", hobby)
+print("Your favourite Game", game)
+print("Your Phone number is", phone)
+print("-----------END---------------")
+
+print("END")
